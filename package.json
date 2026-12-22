@@ -1,0 +1,27 @@
+{
+    "name": "pooling-nplusone",
+    "version": "1.0.0",
+    "description": "",
+    "scripts": {
+        "build": "tsc",
+        "typecheck": "tsc --noEmit",
+        "start": "npm run build && node dist/index.js",
+        "pool": "npm run build && node dist/pool.js",
+        "nplusone": "npm run build && node dist/nplusone.js",
+        "hydration": "npm run build && node dist/hydration.js"
+    },
+    "keywords": [],
+    "author": "hijikesh hijal",
+    "license": "ISC",
+    "type": "commonjs",
+    "devDependencies": {
+        "@types/node": "^26.6.11",
+        "@types/pg": "^8.23.1",
+        "typescript": "^7.0.2"
+    },
+    "dependencies": {
+        "pg": "^8.23.1",
+        "sequelize": "^6.37.8",
+        "zod": "^4.6.7"
+    }
+}
